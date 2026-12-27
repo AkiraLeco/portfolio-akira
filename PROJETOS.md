@@ -19,6 +19,7 @@
 |---|---|:---:|---|---|
 | 🍬 [**Forminha**](#forminha) | Catálogos | 🟢 Demonstração no ar | Next.js 16 · React 19 · TypeScript | [Ver online](https://forminha-six.vercel.app) · [Código](https://github.com/AkiraLeco/catalogo-confeitaria) |
 | 💇 [**Madeixa**](#madeixa) | Sites | 🟢 Demonstração no ar | Next.js 16 · React 19 · TypeScript | [Ver online](https://madeixa-nine.vercel.app) · [Código](https://github.com/AkiraLeco/site-salao) |
+| 👗 [**Varal**](#varal) | Lojas e cardápios | 🟢 Demonstração no ar | HTML · CSS · JavaScript | [Ver online](https://varal-nine.vercel.app) · [Código](https://github.com/AkiraLeco/varal-atelier) |
 | 🍝 [**Osteria Lume**](#osteria-lume) | Lojas e cardápios | 🟢 Demonstração no ar | Next.js 16 · React 19 · TypeScript | [Ver online](https://osteria-lume.vercel.app) · [Código](https://github.com/AkiraLeco/osteria-lume) |
 | 🩸 [**Glicolog**](#glicolog) | Sistemas web | ✅ Concluído | Next.js 16 · TypeScript · Tailwind CSS | [Código](https://github.com/AkiraLeco/glicolog) |
 | 🃏 [**Vino Cards**](#vino-cards) | Lojas e cardápios | 🚧 Em desenvolvimento | Next.js 16 · React 19 · TypeScript | [Ver online](https://vino-cards.vercel.app) · [Código](https://github.com/AkiraLeco/vino-cards) |
@@ -60,6 +61,23 @@ Site de um **salão fictício**. As fotos foram feitas com IA.
 - A mensagem de agendamento sai pronta para o WhatsApp
 
 [Ver online](https://madeixa-nine.vercel.app) · [Código](https://github.com/AkiraLeco/site-salao)
+
+### 👗 Varal
+
+Loja de roupas **fictícia**, com pedido pelo WhatsApp. As fotos foram feitas com IA.
+
+<p align="center">
+  <img src="imagens/varal/desktop.webp" alt="Varal no computador" width="74%">
+  <img src="imagens/varal/mobile.webp" alt="Varal no celular" width="22%">
+</p>
+
+**Destaques**
+- Abertura com painéis que abrem ao toque
+- Filtros por público e tipo, busca, tamanhos esgotados e tabela de medidas
+- A sacola monta o pedido pronto para o WhatsApp
+- Preços, tamanhos e peças ficam em um arquivo só, fácil de trocar
+
+[Ver online](https://varal-nine.vercel.app) · [Código](https://github.com/AkiraLeco/varal-atelier)
 
 ### 🍝 Osteria Lume
 
