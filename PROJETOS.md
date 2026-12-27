@@ -17,6 +17,8 @@
 
 | Projeto | Tipo | Status | Tecnologias | Links |
 |---|---|:---:|---|---|
+| 🍬 [**Forminha**](#forminha) | Catálogos | 🟢 Demonstração no ar | Next.js 16 · React 19 · TypeScript | [Ver online](https://forminha-six.vercel.app) · [Código](https://github.com/AkiraLeco/catalogo-confeitaria) |
+| 💇 [**Madeixa**](#madeixa) | Sites | 🟢 Demonstração no ar | Next.js 16 · React 19 · TypeScript | [Ver online](https://madeixa-nine.vercel.app) · [Código](https://github.com/AkiraLeco/site-salao) |
 | 🍝 [**Osteria Lume**](#osteria-lume) | Lojas e cardápios | 🟢 Demonstração no ar | Next.js 16 · React 19 · TypeScript | [Ver online](https://osteria-lume.vercel.app) · [Código](https://github.com/AkiraLeco/osteria-lume) |
 | 🩸 [**Glicolog**](#glicolog) | Sistemas web | ✅ Concluído | Next.js 16 · TypeScript · Tailwind CSS | [Código](https://github.com/AkiraLeco/glicolog) |
 | 🃏 [**Vino Cards**](#vino-cards) | Lojas e cardápios | 🚧 Em desenvolvimento | Next.js 16 · React 19 · TypeScript | [Ver online](https://vino-cards.vercel.app) · [Código](https://github.com/AkiraLeco/vino-cards) |
@@ -25,6 +27,39 @@
 | 🏋️ [**FORJA Academia**](#academia) | Sites e landing pages | ✅ Concluído | React · Vite · React Router | [Código](https://github.com/AkiraLeco/forja-academia) |
 | 💈 [**Black Crown Barbershop**](#barbearia) | Sites e landing pages | ✅ Concluído | Node.js · Express · HTML | [Código](https://github.com/AkiraLeco/barbearia-black-crown) |
 | 💎 [**Maison Áurea**](#loja-premium) | Lojas e cardápios | ✅ Concluído | Node.js · Express · HTML | [Código](https://github.com/AkiraLeco/maison-aurea) |
+
+### 🍬 Forminha
+
+Catálogo de uma **confeitaria fictícia**. As fotos foram feitas com IA.
+
+<p align="center">
+  <img src="imagens/forminha/desktop.webp" alt="Forminha no computador" width="74%">
+  <img src="imagens/forminha/mobile.webp" alt="Forminha no celular" width="22%">
+</p>
+
+**Destaques**
+- A pessoa monta a caixa de docinhos e vê o preço na hora
+- O pedido sai pronto para o WhatsApp
+- Preços, sabores e fotos ficam em um arquivo só, fácil de trocar
+
+[Ver online](https://forminha-six.vercel.app) · [Código](https://github.com/AkiraLeco/catalogo-confeitaria)
+
+### 💇 Madeixa
+
+Site de um **salão fictício**. As fotos foram feitas com IA.
+
+<p align="center">
+  <img src="imagens/madeixa/desktop.webp" alt="Madeixa no computador" width="74%">
+  <img src="imagens/madeixa/mobile.webp" alt="Madeixa no celular" width="22%">
+</p>
+
+**Destaques**
+- Abertura com os trabalhos e a história da profissional
+- Soma o tempo e o preço dos serviços escolhidos
+- Só libera os dias e períodos em que o serviço cabe
+- A mensagem de agendamento sai pronta para o WhatsApp
+
+[Ver online](https://madeixa-nine.vercel.app) · [Código](https://github.com/AkiraLeco/site-salao)
 
 ### 🍝 Osteria Lume
 
@@ -118,7 +153,8 @@ Diário web de glicemia e insulina para pessoas com diabetes tipo 1, com conta p
 
 [← Voltar ao portfólio](README.md)
 
-</div>### 🃏 Vino Cards
+</div>
+### 🃏 Vino Cards
 <a id="vino-cards"></a>
 
 <img src="https://img.shields.io/badge/Projeto%20fict%C3%ADcio-f59e0b?style=flat-square" alt="Projeto fictício"> <img src="https://img.shields.io/badge/Lojas%20e%20card%C3%A1pios-1e293b?style=flat-square" alt="Lojas e cardápios"> <img src="https://img.shields.io/badge/Em%20desenvolvimento-f59e0b?style=flat-square" alt="🚧 Em desenvolvimento">

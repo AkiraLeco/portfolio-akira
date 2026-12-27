@@ -1,15 +1,15 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=venom&color=0:0f172a,50:1e3a8a,100:2563eb&height=240&section=header&text=Leandro%20Akira&fontSize=62&fontColor=ffffff&fontAlignY=42&desc=Desenvolvedor%20Front-End%20%C2%B7%20Sites%20e%20sistemas%20web&descSize=20&descAlignY=62&animation=fadeIn" alt="Leandro Akira · Desenvolvedor Front-End" width="100%">
+<img src="https://capsule-render.vercel.app/api?type=venom&color=0:0f172a,50:1e3a8a,100:2563eb&height=240&section=header&text=Leandro%20Akira&fontSize=62&fontColor=ffffff&fontAlignY=42&desc=Desenvolvedor%20Front-End%20%C2%B7%20Sites%20para%20neg%C3%B3cios%20locais&descSize=20&descAlignY=62&animation=fadeIn" alt="Leandro Akira · Desenvolvedor Front-End" width="100%">
 
-### Sites e sistemas que *encantam*.
-Rápidos, responsivos, acessíveis e pensados primeiro para o celular.
+### Sites para pequenos negócios, com pedido pelo WhatsApp.
+Pensados primeiro para o celular, com preço e prazo combinados antes de começar.
 
 <a href="https://wa.me/5511995151617"><img src="https://img.shields.io/badge/WhatsApp-Pedir%20or%C3%A7amento-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" alt="WhatsApp"></a>
 <a href="PROJETOS.md"><img src="https://img.shields.io/badge/Projetos-Ver%20todos-2563eb?style=for-the-badge&logo=files&logoColor=white" alt="Projetos"></a>
 <a href="https://github.com/AkiraLeco"><img src="https://img.shields.io/badge/GitHub-AkiraLeco-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"></a>
 
-<img src="https://img.shields.io/badge/Dispon%C3%ADvel-para%20novos%20projetos-22c55e?style=flat-square" alt="Disponível"> <img src="https://img.shields.io/badge/Projetos-8-2563eb?style=flat-square" alt="8 projetos"> <img src="https://img.shields.io/badge/Foco-mobile%20first-8b5cf6?style=flat-square" alt="Mobile first"> <img src="https://img.shields.io/badge/Acessibilidade-WCAG%202.2%20AA-f59e0b?style=flat-square" alt="WCAG 2.2 AA">
+<img src="https://img.shields.io/badge/Dispon%C3%ADvel-para%20novos%20projetos-22c55e?style=flat-square" alt="Disponível"> <img src="https://img.shields.io/badge/Projetos-10-2563eb?style=flat-square" alt="10 projetos"> <img src="https://img.shields.io/badge/Foco-mobile%20first-8b5cf6?style=flat-square" alt="Mobile first">
 
 **[Sobre](#-sobre-mim)** · **[Serviços](#-serviços)** · **[Projetos](#-projetos)** · **[Processo](#-como-trabalho)** · **[Stack](#-stack)** · **[Contato](#-contato)**
 
@@ -23,16 +23,16 @@ Rápidos, responsivos, acessíveis e pensados primeiro para o celular.
   <tr>
     <td width="60%" valign="top">
 
-Sou desenvolvedor front-end e transformo ideias de negócios em sites e sistemas web que funcionam de verdade: **carregam rápido, se adaptam a qualquer tela, são acessíveis e fáceis de usar.**
+Sou desenvolvedor front-end e crio sites para pequenos negócios: **funcionam no celular e no computador, são fáceis de usar e levam o pedido pronto para o WhatsApp.**
 
-Trabalho principalmente com **Next.js, React e TypeScript** e uso **Supabase** quando o projeto precisa de banco de dados, login e armazenamento de arquivos.
+Trabalho principalmente com **Next.js, React e TypeScript**. Nos meus projetos pessoais, também estudo banco de dados com **Supabase**.
 
 </td>
     <td width="40%" valign="top">
 
 | | |
 |---|---|
-| 🎯 **Foco** | Negócios locais e sistemas sob medida |
+| 🎯 **Foco** | Negócios locais |
 | 📱 **Prioridade** | Celular primeiro |
 | ♿ **Cuidado** | Acessibilidade e desempenho |
 | 🧪 **Qualidade** | Código testado |
@@ -50,8 +50,8 @@ Trabalho principalmente com **Next.js, React e TypeScript** e uso **Supabase** q
   <tr>
     <td width="25%" valign="top" align="center"><h3>🌐</h3><b>Sites institucionais</b><br><sub>Barbearias, academias, personal trainers e estética, com WhatsApp e localização.</sub></td>
     <td width="25%" valign="top" align="center"><h3>🚀</h3><b>Landing pages</b><br><sub>Uma página direta, feita para transformar visitantes em clientes.</sub></td>
-    <td width="25%" valign="top" align="center"><h3>🍽️</h3><b>Cardápios e lojas</b><br><sub>QR Code, carrinho e pedido pelo WhatsApp, com painel para o dono.</sub></td>
-    <td width="25%" valign="top" align="center"><h3>⚙️</h3><b>Sistemas web</b><br><sub>Login, banco de dados, gráficos e área administrativa.</sub></td>
+    <td width="25%" valign="top" align="center"><h3>🍽️</h3><b>Cardápios e catálogos</b><br><sub>O cliente escolhe os itens, vê o total e envia o pedido pronto pelo WhatsApp.</sub></td>
+    <td width="25%" valign="top" align="center"><h3>🔧</h3><b>Manutenção</b><br><sub>Acompanhamento, correções e pequenas alterações depois da entrega.</sub></td>
   </tr>
 </table>
 
@@ -60,20 +60,20 @@ Trabalho principalmente com **Next.js, React e TypeScript** e uso **Supabase** q
 ## 📂 Projetos
 
 > [!NOTE]
-> Todos os projetos abaixo são **fictícios**: foram criados por mim para estudo e para demonstrar o meu trabalho. Não são de clientes, e os negócios e dados mostrados não existem.
+> Os negócios dos exemplos abaixo são **fictícios**: criei os sites para estudo e para demonstrar o meu trabalho. Não são de clientes. As fotos da Forminha e do Madeixa foram feitas com IA.
 
 ### ✨ Galeria
 
 <table>
   <tr>
+<td width="33%" align="center" valign="top"><a href="https://forminha-six.vercel.app"><img src="imagens/forminha/desktop.webp" alt="Forminha" width="100%"></a><br><b>🍬 Forminha</b><br><sub>Confeitaria: monte a caixa de docinhos e peça</sub></td>
+<td width="33%" align="center" valign="top"><a href="https://madeixa-nine.vercel.app"><img src="imagens/madeixa/desktop.webp" alt="Madeixa" width="100%"></a><br><b>💇 Madeixa</b><br><sub>Salão: tempo, preço e escolha do dia</sub></td>
 <td width="33%" align="center" valign="top"><a href="PROJETOS.md#osteria-lume"><img src="imagens/osteria-lume/desktop-capa.jpg" alt="Osteria Lume" width="100%"></a><br><b>🍝 Osteria Lume</b><br><sub>Cardápio digital de restaurante italiano</sub></td>
-<td width="33%" align="center" valign="top"><a href="PROJETOS.md#glicolog"><img src="https://raw.githubusercontent.com/AkiraLeco/glicolog/HEAD/docs/capturas/grafico-desktop.png" alt="Glicolog" width="100%"></a><br><b>🩸 Glicolog</b><br><sub>Diário de glicemia e insulina para diabetes tipo 1</sub></td>
-<td width="33%" align="center" valign="top"><a href="PROJETOS.md#vino-cards"><img src="imagens/vino-cards/desktop.webp" alt="Vino Cards" width="100%"></a><br><b>🃏 Vino Cards</b><br><sub>Vitrine de cartas Pokémon TCG e Riftbound</sub></td>
   </tr>
   <tr>
 <td width="33%" align="center" valign="top"><a href="PROJETOS.md#norte-ecommerce"><img src="imagens/norte-ecommerce/desktop.webp" alt="NORTE" width="100%"></a><br><b>🛍️ NORTE</b><br><sub>E-commerce de moda com painel administrativo</sub></td>
 <td width="33%" align="center" valign="top"><a href="PROJETOS.md#sabor-e-arte"><img src="imagens/sabor-e-arte/desktop.webp" alt="Sabor & Arte" width="100%"></a><br><b>🍽️ Sabor & Arte</b><br><sub>Restaurante com cardápio digital e pedidos online</sub></td>
-<td width="33%" align="center" valign="top"><a href="PROJETOS.md#academia"><img src="imagens/academia/desktop.webp" alt="FORJA Academia" width="100%"></a><br><b>🏋️ FORJA Academia</b><br><sub>Site institucional de alta conversão para academia</sub></td>
+<td width="33%" align="center" valign="top"><a href="PROJETOS.md#academia"><img src="imagens/academia/desktop.webp" alt="FORJA Academia" width="100%"></a><br><b>🏋️ FORJA Academia</b><br><sub>Site institucional para academia</sub></td>
   </tr>
   <tr>
 <td width="33%" align="center" valign="top"><a href="PROJETOS.md#barbearia"><img src="imagens/barbearia/desktop.webp" alt="Black Crown Barbershop" width="100%"></a><br><b>💈 Black Crown Barbershop</b><br><sub>Barbearia premium com agendamento online</sub></td>
@@ -85,12 +85,12 @@ Trabalho principalmente com **Next.js, React e TypeScript** e uso **Supabase** q
 
 | Projeto | Tipo | Status | Links |
 |---|---|:---:|---|
+| 🍬 **Forminha** | Catálogo de confeitaria com pedido pelo WhatsApp | 🟢 Demonstração no ar | [Ver online](https://forminha-six.vercel.app) · [Código](https://github.com/AkiraLeco/catalogo-confeitaria) |
+| 💇 **Madeixa** | Site de salão com escolha de serviços e dia | 🟢 Demonstração no ar | [Ver online](https://madeixa-nine.vercel.app) · [Código](https://github.com/AkiraLeco/site-salao) |
 | 🍝 **Osteria Lume** | Cardápio digital de restaurante italiano | 🟢 Demonstração no ar | [Ver online](https://osteria-lume.vercel.app) · [Código](https://github.com/AkiraLeco/osteria-lume) |
-| 🩸 **Glicolog** | Diário de glicemia e insulina para diabetes tipo 1 | ✅ Concluído | [Código](https://github.com/AkiraLeco/glicolog) |
-| 🃏 **Vino Cards** | Vitrine de cartas Pokémon TCG e Riftbound | 🚧 Em desenvolvimento | [Ver online](https://vino-cards.vercel.app) · [Código](https://github.com/AkiraLeco/vino-cards) |
 | 🛍️ **NORTE** | E-commerce de moda com painel administrativo | ✅ Concluído | [Código](https://github.com/AkiraLeco/norte-ecommerce) |
 | 🍽️ **Sabor & Arte** | Restaurante com cardápio digital e pedidos online | ✅ Concluído | [Código](https://github.com/AkiraLeco/sabor-e-arte) |
-| 🏋️ **FORJA Academia** | Site institucional de alta conversão para academia | ✅ Concluído | [Código](https://github.com/AkiraLeco/forja-academia) |
+| 🏋️ **FORJA Academia** | Site institucional para academia | ✅ Concluído | [Código](https://github.com/AkiraLeco/forja-academia) |
 | 💈 **Black Crown Barbershop** | Barbearia premium com agendamento online | ✅ Concluído | [Código](https://github.com/AkiraLeco/barbearia-black-crown) |
 | 💎 **Maison Áurea** | Loja virtual premium de joias | ✅ Concluído | [Código](https://github.com/AkiraLeco/maison-aurea) |
 
@@ -99,6 +99,15 @@ Trabalho principalmente com **Next.js, React e TypeScript** e uso **Supabase** q
 <a href="PROJETOS.md"><img src="https://img.shields.io/badge/Ver%20detalhes%20e%20imagens%20de%20todos%20os%20projetos%20%E2%86%92-2563eb?style=for-the-badge" alt="Ver detalhes dos projetos"></a>
 
 </div>
+
+### 🧑‍💻 Projetos pessoais
+
+Feitos para uso próprio e estudo.
+
+| Projeto | Tipo | Status | Links |
+|---|---|:---:|---|
+| 🩸 **Glicolog** | Diário de glicemia e insulina para diabetes tipo 1 | ✅ Concluído | [Código](https://github.com/AkiraLeco/glicolog) |
+| 🃏 **Vino Cards** | Vitrine de cartas Pokémon TCG e Riftbound | 🚧 Em desenvolvimento | [Ver online](https://vino-cards.vercel.app) · [Código](https://github.com/AkiraLeco/vino-cards) |
 
 ### 🏢 Projetos reais
 
