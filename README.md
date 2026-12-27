@@ -6,6 +6,7 @@
 Pensados primeiro para o celular, com preço e prazo combinados antes de começar.
 
 <a href="https://wa.me/5511995151617"><img src="https://img.shields.io/badge/WhatsApp-Pedir%20or%C3%A7amento-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" alt="WhatsApp"></a>
+<a href="https://leandroakira.netlify.app"><img src="https://img.shields.io/badge/Site-Ver%20exemplos%20e%20pre%C3%A7os-f59e0b?style=for-the-badge" alt="Meu site, com exemplos e preços"></a>
 <a href="PROJETOS.md"><img src="https://img.shields.io/badge/Projetos-Ver%20todos-2563eb?style=for-the-badge&logo=files&logoColor=white" alt="Projetos"></a>
 <a href="https://github.com/AkiraLeco"><img src="https://img.shields.io/badge/GitHub-AkiraLeco-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"></a>
 
