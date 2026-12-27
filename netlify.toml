@@ -1,0 +1,6 @@
+# A Netlify publica só a pasta site. O resto do repositório é a apresentação no GitHub.
+[build]
+  base = ""
+  command = ""
+  publish = "site"
+  ignore = "git diff --quiet $CACHED_COMMIT_REF $COMMIT_REF -- site netlify.toml"
