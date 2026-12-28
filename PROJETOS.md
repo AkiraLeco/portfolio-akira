@@ -25,7 +25,7 @@
 | 🃏 [**Vino Cards**](#vino-cards) | Lojas e cardápios | 🚧 Em desenvolvimento | Next.js 16 · React 19 · TypeScript | [Ver online](https://vino-cards.vercel.app) · [Código](https://github.com/AkiraLeco/vino-cards) |
 | 🛍️ [**NORTE**](#norte-ecommerce) | Lojas e cardápios | ✅ Concluído | React · Vite · React Router | [Código](https://github.com/AkiraLeco/norte-ecommerce) |
 | 🍽️ [**Sabor & Arte**](#sabor-e-arte) | Lojas e cardápios | ✅ Concluído | React · Vite · React Router | [Código](https://github.com/AkiraLeco/sabor-e-arte) |
-| 🏋️ [**FORJA Academia**](#academia) | Sites e landing pages | ✅ Concluído | React · Vite · React Router | [Código](https://github.com/AkiraLeco/forja-academia) |
+| 🏋️ [**FORJA Academia**](#academia) | Sites e landing pages | 🟢 Demonstração no ar | React · Vite · React Router | [Ver online](https://forja-academia-beta.vercel.app) · [Código](https://github.com/AkiraLeco/forja-academia) |
 | 💈 [**Black Crown Barbershop**](#barbearia) | Sites e landing pages | ✅ Concluído | Node.js · Express · HTML | [Código](https://github.com/AkiraLeco/barbearia-black-crown) |
 | 💎 [**Maison Áurea**](#loja-premium) | Lojas e cardápios | ✅ Concluído | Node.js · Express · HTML | [Código](https://github.com/AkiraLeco/maison-aurea) |
 

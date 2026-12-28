@@ -11,6 +11,7 @@ button { font: inherit; color: inherit; touch-action: manipulation; }
 :root { --fundo: #ffc93c; --letra: #2a1733; --botao: #2a1733; --no-botao: #fff; }
 .abertura { position: relative; display: grid; grid-template-columns: minmax(0, 1fr); min-height: 100svh; overflow: clip; color: var(--letra); background: var(--fundo); transition: background-color .4s ease-out, color .25s ease-out; }
 :root[data-ramo="salao"] { --fundo: #12594c; --letra: #fff1e8; --botao: #f7bd72; --no-botao: #0a2925; }
+:root[data-ramo="academia"] { --fundo: #c2202f; --letra: #fff; --botao: #fff; --no-botao: #7a0f1a; }
 :root[data-ramo="restaurante"] { --fundo: #a63f1c; --letra: #fff; --botao: #fff; --no-botao: #4a1a0a; }
 :root[data-ramo="loja"] { --fundo: #ffb094; --letra: #141414; --botao: #141414; --no-botao: #fff; }
 a { color: inherit; text-underline-offset: 5px; }
@@ -22,9 +23,9 @@ a { color: inherit; text-underline-offset: 5px; }
 .texto { padding: .5rem var(--lado) 0; }
 h1 { max-width: 13ch; font: 700 clamp(2.15rem, 10.2vw, 3.2rem)/1 "Funnel Display", sans-serif; letter-spacing: -.025em; text-wrap: balance; }
 .quem { max-width: 36ch; margin-top: .8rem; }
-.ramos { display: flex; justify-content: space-between; margin-top: .9rem; border-bottom: 2px solid color-mix(in srgb, var(--letra) 28%, transparent); }
-.ramos button { position: relative; min-height: 48px; padding: 0 .1rem; border: 0; background: none; font-weight: 600; font-size: clamp(.9375rem, 4.2vw, 1.0625rem); cursor: pointer; }
-.ramos button::after { content: ""; position: absolute; left: 0; right: 0; bottom: -2px; height: 4px; background: currentColor; transform: scaleX(0); transform-origin: 0 50%; transition: transform .22s ease-out; }
+.ramos { display: grid; grid-template-columns: repeat(3, auto); justify-content: space-between; margin-top: .6rem; }
+.ramos button { position: relative; justify-self: start; min-height: 46px; padding: 0 .1rem; border: 0; background: none; font-weight: 600; font-size: clamp(.9375rem, 4.2vw, 1.0625rem); cursor: pointer; }
+.ramos button::after { content: ""; position: absolute; left: 0; right: 0; bottom: 5px; height: 4px; background: currentColor; transform: scaleX(0); transform-origin: 0 50%; transition: transform .22s ease-out; }
 .ramos button[aria-pressed="true"]::after { transform: none; }
 .legenda { min-height: 7.2rem; padding-top: .8rem; }
 .legenda a { display: inline-flex; align-items: center; min-height: 44px; font-weight: 650; }
@@ -32,7 +33,7 @@ h1 { max-width: 13ch; font: 700 clamp(2.15rem, 10.2vw, 3.2rem)/1 "Funnel Display
 .fones { --larg: min(62vw, 17rem); position: relative; height: calc(var(--larg) * 1600 / 780); touch-action: pan-y; }
 .fone { position: absolute; top: 0; left: 50%; width: var(--larg); margin-left: calc(var(--larg) / -2); padding: 0; border: 0; border-radius: 1.6rem; overflow: hidden; background: #141312; cursor: pointer; transform: translateX(calc(var(--lugar) * 108%)) scale(.9); transform-origin: 50% 50%; transition: transform var(--mov); box-shadow: 0 0 0 5px #141312; }
 .fone[data-lugar="0"] { transform: none; }
-.fone[data-lugar="2"] { visibility: hidden; }
+.fone[data-lugar="2"], .fone[data-lugar="3"] { visibility: hidden; }
 .fone img { display: block; width: 100%; height: auto; }
 
 .acao { position: sticky; z-index: 5; bottom: 0; order: 2; padding: .75rem var(--lado) calc(.75rem + env(safe-area-inset-bottom)); background: var(--fundo); transition: background-color .4s ease-out; }
@@ -92,8 +93,8 @@ details p { max-width: 58ch; padding-bottom: 1.2rem; }
   .texto { grid-column: 1; grid-row: 3; padding: 0 0 0 var(--lado); }
   h1 { font-size: clamp(3rem, 5vw, 5.5rem); }
   .quem { max-width: 42ch; margin-top: 1.1rem; font-size: 1.1875rem; }
-  .ramos { justify-content: flex-start; gap: 1.75rem; margin-top: 1.5rem; }
-  .ramos button { font-size: 1.1875rem; }
+  .ramos { grid-template-columns: repeat(3, auto); justify-content: start; gap: 0 1.6rem; margin-top: 1.25rem; }
+  .ramos button { font-size: clamp(1rem, 1.35vw, 1.1875rem); }
   .legenda { min-height: 7rem; max-width: 34rem; font-size: 1.125rem; }
   .fones { --larg: min(24vw, calc((100svh - 9rem) * 780 / 1600)); position: absolute; left: 50%; right: 0; top: calc(50% + 1.6rem); margin-top: calc(var(--larg) * -800 / 780); }
   .fone { left: 0; margin-left: 6px; border-radius: 2rem; transform-origin: 0 50%; transform: translateX(calc(var(--lugar) * 112%)) scale(.88); }
@@ -104,7 +105,7 @@ details p { max-width: 58ch; padding-bottom: 1.2rem; }
   .botao { width: fit-content; }
   .nota { grid-column: 1; grid-row: 5; padding: 1rem 0 0 var(--lado); }
 }
-@media (max-width: 859px) and (min-width: 600px) { .texto, .topo, .acao, .nota { padding-inline: 8vw; } .ramos { justify-content: flex-start; gap: 2rem; } .legenda { min-height: 5rem; } }
+@media (max-width: 859px) and (min-width: 600px) { .texto, .topo, .acao, .nota { padding-inline: 8vw; } .ramos { grid-template-columns: repeat(5, auto); justify-content: space-between; gap: 0; } .legenda { min-height: 5rem; } }
 @media (min-width: 860px) {
   .bloco { padding-block: 5.5rem; }
   .sobre, .duvidas { padding-top: 0; }
@@ -135,6 +136,7 @@ details p { max-width: 58ch; padding-bottom: 1.2rem; }
   .fone { left: 0; margin-left: 6px; transform-origin: 0 50%; }
   .fone[data-lugar="-1"] { opacity: 0; pointer-events: none; transform: translateX(-30%) scale(.88); }
 }
+@media (min-width: 1200px) { .ramos { grid-template-columns: repeat(5, auto); } }
 @media (min-width: 1800px) { html { font-size: 118.75%; } }
 @media (min-width: 2400px) { html { font-size: 143.75%; } }
 @media (prefers-reduced-motion: reduce) { *, *::before, *::after { transition: none !important; } }

@@ -93,7 +93,7 @@ Trabalho principalmente com **Next.js, React e TypeScript**. Nos meus projetos p
 | 🍝 **Osteria Lume** | Cardápio digital de restaurante italiano | 🟢 Demonstração no ar | [Ver online](https://osteria-lume.vercel.app) · [Código](https://github.com/AkiraLeco/osteria-lume) |
 | 🛍️ **NORTE** | E-commerce de moda com painel administrativo | ✅ Concluído | [Código](https://github.com/AkiraLeco/norte-ecommerce) |
 | 🍽️ **Sabor & Arte** | Restaurante com cardápio digital e pedidos online | ✅ Concluído | [Código](https://github.com/AkiraLeco/sabor-e-arte) |
-| 🏋️ **FORJA Academia** | Site institucional para academia | ✅ Concluído | [Código](https://github.com/AkiraLeco/forja-academia) |
+| 🏋️ **FORJA Academia** | Site institucional para academia | 🟢 Demonstração no ar | [Ver online](https://forja-academia-beta.vercel.app) · [Código](https://github.com/AkiraLeco/forja-academia) |
 | 💈 **Black Crown Barbershop** | Barbearia premium com agendamento online | ✅ Concluído | [Código](https://github.com/AkiraLeco/barbearia-black-crown) |
 | 💎 **Maison Áurea** | Loja virtual premium de joias | ✅ Concluído | [Código](https://github.com/AkiraLeco/maison-aurea) |
 
