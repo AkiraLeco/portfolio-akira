@@ -1,26 +1,22 @@
-<div align="center">
+<a href="https://leandroakira.netlify.app"><img src="imagens/capa.jpg" alt="Site do Leandro Akira" width="100%"></a>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,100:2563eb&height=160&section=header&text=Projetos&fontSize=56&fontColor=ffffff&fontAlignY=40&desc=Akira%20·%20Desenvolvedor%20Front-End&descSize=18&descAlignY=62" alt="Projetos · Akira" width="100%">
+# Projetos de Leandro Akira
 
-[← Voltar ao portfólio](README.md)
-
-[🧪 Projetos fictícios](#-projetos-fictícios) · [🏢 Projetos reais](#-projetos-reais)
-
-</div>
+[Voltar ao início](README.md) · [Ver exemplos e preços](https://leandroakira.netlify.app)
 
 ---
 
-## 🧪 Projetos fictícios
+## Projetos
 
 > [!NOTE]
-> **Estes projetos são fictícios.** Foram criados por mim para estudo e para demonstrar o meu trabalho. As marcas, os negócios e os dados mostrados não existem, e nenhum deles foi feito para um cliente.
+> **Os negócios dos exemplos são fictícios.** Criei os sites para estudo e para demonstrar o meu trabalho. As marcas e os dados não existem, e nenhum foi feito para um cliente. O Glicolog e o Vino Cards são projetos pessoais.
 
 | Projeto | Tipo | Status | Tecnologias | Links |
 |---|---|:---:|---|---|
 | 🍬 [**Forminha**](#forminha) | Catálogos | 🟢 Demonstração no ar | Next.js 16 · React 19 · TypeScript | [Ver online](https://forminha-six.vercel.app) · [Código](https://github.com/AkiraLeco/catalogo-confeitaria) |
 | 💇 [**Madeixa**](#madeixa) | Sites | 🟢 Demonstração no ar | Next.js 16 · React 19 · TypeScript | [Ver online](https://madeixa-nine.vercel.app) · [Código](https://github.com/AkiraLeco/site-salao) |
 | 👗 [**Varal**](#varal) | Lojas e cardápios | 🟢 Demonstração no ar | HTML · CSS · JavaScript | [Ver online](https://varal-nine.vercel.app) · [Código](https://github.com/AkiraLeco/varal-atelier) |
-| 🍝 [**Osteria Lume**](#osteria-lume) | Lojas e cardápios | 🟢 Demonstração no ar | Next.js 16 · React 19 · TypeScript | [Ver online](https://osteria-lume.vercel.app) · [Código](https://github.com/AkiraLeco/osteria-lume) |
+| 🍝 [**Osteria Lume**](#osteria-lume) | Lojas e cardápios | 🟢 Demonstração no ar | Next.js 16 · React 19 · TypeScript | [Ver online](https://osteria-lume.vercel.app/pt) · [Código](https://github.com/AkiraLeco/osteria-lume) |
 | 🩸 [**Glicolog**](#glicolog) | Sistemas web | ✅ Concluído | Next.js 16 · TypeScript · Tailwind CSS | [Código](https://github.com/AkiraLeco/glicolog) |
 | 🃏 [**Vino Cards**](#vino-cards) | Lojas e cardápios | 🚧 Em desenvolvimento | Next.js 16 · React 19 · TypeScript | [Ver online](https://vino-cards.vercel.app) · [Código](https://github.com/AkiraLeco/vino-cards) |
 | 🛍️ [**NORTE**](#norte-ecommerce) | Lojas e cardápios | ✅ Concluído | React · Vite · React Router | [Código](https://github.com/AkiraLeco/norte-ecommerce) |
@@ -110,12 +106,12 @@ Cardápio digital de um **restaurante italiano fictício**, feito para o cliente
 
 <img src="https://img.shields.io/badge/Next.js_16-000000?style=flat-square&logo=nextdotjs&logoColor=white" alt="Next.js"> <img src="https://img.shields.io/badge/React_19-20232A?style=flat-square&logo=react&logoColor=61DAFB" alt="React"> <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript"> <img src="https://img.shields.io/badge/Tailwind_4-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white" alt="Tailwind CSS">
 
-<a href="https://osteria-lume.vercel.app"><img src="https://img.shields.io/badge/Ver%20online-2563eb?style=for-the-badge&logo=vercel&logoColor=white" alt="Ver online"></a>
+<a href="https://osteria-lume.vercel.app/pt"><img src="https://img.shields.io/badge/Ver%20online-2563eb?style=for-the-badge&logo=vercel&logoColor=white" alt="Ver online"></a>
 <a href="https://github.com/AkiraLeco/osteria-lume"><img src="https://img.shields.io/badge/Código-181717?style=for-the-badge&logo=github&logoColor=white" alt="Código"></a>
 
 ### 🩸 Glicolog
 
-<img src="https://img.shields.io/badge/Projeto%20fictício-f59e0b?style=flat-square" alt="Projeto fictício"> <img src="https://img.shields.io/badge/Sistema%20web-2563eb?style=flat-square" alt="Sistema web"> <img src="https://img.shields.io/badge/Concluído-22c55e?style=flat-square" alt="Concluído">
+<img src="https://img.shields.io/badge/Projeto%20pessoal-f59e0b?style=flat-square" alt="Projeto pessoal"> <img src="https://img.shields.io/badge/Sistema%20web-2563eb?style=flat-square" alt="Sistema web"> <img src="https://img.shields.io/badge/Concluído-22c55e?style=flat-square" alt="Concluído">
 
 Diário web de glicemia e insulina para pessoas com diabetes tipo 1, com conta própria, gráficos e importação de planilhas. **Projeto de estudo:** não é um produto em uso e não substitui orientação médica.
 
@@ -138,7 +134,7 @@ Diário web de glicemia e insulina para pessoas com diabetes tipo 1, com conta p
 - Registro rápido com a classificação da glicemia aparecendo enquanto o valor é digitado
 - Gráficos de 1, 7 ou 30 dias com faixa-alvo personalizável
 - Importação de CSV com pré-visualização e sem duplicar registros
-- **Acessibilidade:** zero violações WCAG 2.2 AA e paleta validada para daltonismo
+- **Acessibilidade:** paleta validada para daltonismo
 - **Privacidade (LGPD):** cada conta só vê os próprios dados (Row Level Security)
 - **Testes:** ~100 testes unitários e ~85 de ponta a ponta em 3 tamanhos de tela
 
@@ -146,36 +142,10 @@ Diário web de glicemia e insulina para pessoas com diabetes tipo 1, com conta p
 
 <a href="https://github.com/AkiraLeco/glicolog"><img src="https://img.shields.io/badge/Código-181717?style=for-the-badge&logo=github&logoColor=white" alt="Código"></a>
 
----
-
-## 🏢 Projetos reais
-
-> [!TIP]
-> **Sites feitos para clientes e negócios de verdade.** Ainda não há nenhum publicado aqui. Os próximos tipos de site que quero fazer:
-
-| Tipo | Para quem |
-|---|---|
-| 💈 Site institucional | Barbearias |
-| 🏋️ Site institucional | Academias |
-| 💪 Portfólio profissional | Personal trainers |
-| 💄 Site institucional | Estética e beleza |
-| 🚀 Landing page | Negócios locais em geral |
-
-**Quer que o seu negócio seja o primeiro desta lista?**
-
-<a href="https://wa.me/5511995151617"><img src="https://img.shields.io/badge/WhatsApp-Pedir%20orçamento-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" alt="WhatsApp"></a>
-
----
-
-<div align="center">
-
-[← Voltar ao portfólio](README.md)
-
-</div>
 ### 🃏 Vino Cards
 <a id="vino-cards"></a>
 
-<img src="https://img.shields.io/badge/Projeto%20fict%C3%ADcio-f59e0b?style=flat-square" alt="Projeto fictício"> <img src="https://img.shields.io/badge/Lojas%20e%20card%C3%A1pios-1e293b?style=flat-square" alt="Lojas e cardápios"> <img src="https://img.shields.io/badge/Em%20desenvolvimento-f59e0b?style=flat-square" alt="🚧 Em desenvolvimento">
+<img src="https://img.shields.io/badge/Projeto%20pessoal-f59e0b?style=flat-square" alt="Projeto pessoal"> <img src="https://img.shields.io/badge/Lojas%20e%20card%C3%A1pios-1e293b?style=flat-square" alt="Lojas e cardápios"> <img src="https://img.shields.io/badge/Em%20desenvolvimento-f59e0b?style=flat-square" alt="🚧 Em desenvolvimento">
 
 Vitrine online para um vendedor de cartas de Pokémon TCG e Riftbound, produtos selados e acessórios. O vendedor cadastra o estoque em um painel protegido por senha, e os clientes navegam, filtram e consultam preço, estado e disponibilidade.
 
@@ -349,4 +319,8 @@ Loja virtual de alta joalheria em preto e dourado, com tipografia serifada, cat�
 
 <a href="https://github.com/AkiraLeco/maison-aurea"><img src="https://img.shields.io/badge/C%C3%B3digo-181717?style=for-the-badge&logo=github&logoColor=white" alt="Código no GitHub"></a>
 
+---
 
+## Quer um site para o seu negócio?
+
+Ainda não há site de cliente publicado aqui. [Veja os exemplos e os preços](https://leandroakira.netlify.app) ou [fale comigo no WhatsApp](https://wa.me/5511995151617).
