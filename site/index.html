@@ -19,19 +19,27 @@
   <link rel="stylesheet" href="css/site.css">
 </head>
 <body>
-  <main>
-  <section class="abertura" id="abertura">
-    <header class="topo"><a class="nome" href="#abertura">Leandro Akira</a><a class="link" href="#como">Como funciona</a></header>
-    <div class="texto">
-      <h1>Um site com a cara do seu negócio</h1>
-      <p class="quem">Faço sites em Santo André, a partir de R$&nbsp;1.500. Toque no seu ramo e veja um&nbsp;exemplo.</p>
-      <div class="ramos" id="ramos" role="group" aria-label="Seu ramo"></div>
-      <div class="legenda" id="legenda" aria-live="polite"></div>
-    </div>
-    <div class="fones" id="fones"></div>
-    <div class="acao"><a class="botao" id="acao" href="#precos">Ver pacotes e preços</a></div>
-    <p class="nota">Os exemplos usam negócios fictícios. As fotos são de banco de imagens ou feitas com IA.</p>
-  </section>
+<header class="topo">
+  <a class="nome" href="#abertura">Leandro Akira</a>
+  <nav id="menu" aria-label="Menu"><a href="#exemplo">Exemplos</a><a href="#como">Como funciona</a><a href="#sobre">Quem faz</a><a href="#duvidas">Dúvidas</a><a class="botao" href="#precos">Ver preços</a></nav>
+  <button type="button" class="abre" id="abre" aria-expanded="false" aria-controls="menu" aria-label="Abrir menu"><i></i><i></i></button>
+</header>
+<main>
+<section class="abertura" id="abertura">
+  <div class="fotos" id="fotos" aria-hidden="true"></div>
+  <div class="texto">
+    <h1><span>Um site com a cara</span> <span class="cor" id="ramoTitulo" aria-live="polite">da sua confeitaria.</span></h1>
+    <p class="quem">Faço sites em Santo André, a partir de R$&nbsp;1.500. Toque no seu ramo e veja um exemplo funcionando.</p>
+    <div class="ramos" id="ramos" role="group" aria-label="Seu ramo"></div>
+    <div class="acoes"><a class="botao" id="abrir" target="_blank" rel="noopener" href="https://forminha-six.vercel.app">Abrir o exemplo</a><a class="botao vazio" href="#precos">Ver preços</a></div>
+    <ul class="fatos"><li><strong>6 exemplos</strong>para abrir e testar</li><li><strong>15 dias</strong>de garantia</li><li><strong>50% + 50%</strong>no início e na entrega</li></ul>
+  </div>
+  <figure class="exemplo" id="exemplo">
+    <a class="fone" id="fone" target="_blank" rel="noopener" href="https://forminha-six.vercel.app"></a>
+    <figcaption id="legenda"></figcaption>
+  </figure>
+  <p class="nota">Os exemplos usam negócios fictícios. As fotos são de banco de imagens ou feitas com IA.</p>
+</section>
 
   <section class="bloco" id="precos">
     <h2>Pacotes</h2>
@@ -91,12 +99,13 @@
   </section>
 
   <footer class="fim" id="contato">
+    <div class="fotos" id="fotosFim" aria-hidden="true"></div>
     <h2>Gostou de algum exemplo?</h2>
     <p id="contatoTexto">Se você recebeu este link de mim, é só responder na mesma conversa e me dizer qual é o seu negócio.</p>
     <a class="botao" id="fimAcao" href="#abertura">Rever os exemplos</a>
     <p class="assina">Leandro Akira, Santo André</p>
   </footer>
-  </main>
-  <script src="js/site.js"></script>
+</main>
+<script src="js/site.js"></script>
 </body>
 </html>
