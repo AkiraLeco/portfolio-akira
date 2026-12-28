@@ -323,4 +323,4 @@ Loja virtual de alta joalheria em preto e dourado, com tipografia serifada, cat�
 
 ## Quer um site para o seu negócio?
 
-Ainda não há site de cliente publicado aqui. [Veja os exemplos e os preços](https://leandroakira.netlify.app) ou [fale comigo no WhatsApp](https://wa.me/5511995151617).
+Ainda não há site de cliente publicado aqui. [Veja os exemplos e os preços](https://leandroakira.netlify.app).

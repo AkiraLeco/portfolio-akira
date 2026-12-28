@@ -4,7 +4,7 @@
 
 Desenvolvedor de sites em Santo André - São Paulo. Faço sites para pequenos negócios, com pedido ou agendamento pelo WhatsApp, pensados primeiro para o celular.
 
-**[Ver exemplos e preços](https://leandroakira.netlify.app)** · **[Falar comigo no WhatsApp](https://wa.me/5511995151617)**
+**[Ver exemplos e preços](https://leandroakira.netlify.app)**
 
 ## Exemplos no ar
 
