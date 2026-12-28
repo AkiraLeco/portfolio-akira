@@ -55,7 +55,7 @@ Site de um **salão fictício**. As fotos foram feitas com IA.
 </p>
 
 **Destaques**
-- Abertura com os trabalhos e a história da profissional
+- Mostra os trabalhos e a história da profissional
 - Soma o tempo e o preço dos serviços escolhidos
 - Só libera os dias e períodos em que o serviço cabe
 - A mensagem de agendamento sai pronta para o WhatsApp
@@ -72,7 +72,7 @@ Loja de roupas **fictícia**, com pedido pelo WhatsApp. As fotos foram feitas co
 </p>
 
 **Destaques**
-- Abertura com painéis que abrem ao toque
+- Destaques em painéis que abrem ao toque
 - Filtros por público e tipo, busca, tamanhos esgotados e tabela de medidas
 - A sacola monta o pedido pronto para o WhatsApp
 - Preços, tamanhos e peças ficam em um arquivo só, fácil de trocar
@@ -90,12 +90,12 @@ Cardápio digital de um **restaurante italiano fictício**, feito para o cliente
 <br>
 
 <p align="center">
-  <img src="imagens/osteria-lume/desktop-capa.jpg" alt="Capa do Osteria Lume no computador, com o indicador Aberto agora" width="100%">
+  <img src="imagens/osteria-lume/desktop-capa.jpg" alt="Capa do Osteria Lume no computador" width="100%">
 </p>
 <p align="center">
   <img src="imagens/osteria-lume/desktop-cardapio.jpg" alt="Cardápio no computador com filtros, categorias e cards de pratos" width="58%">
   <img src="imagens/osteria-lume/celular-prato.jpg" alt="Detalhe de um prato aberto no celular" width="19%">
-  <img src="imagens/osteria-lume/celular-escuro.jpg" alt="Cardápio no celular em tema escuro, mostrando o Almoço Executivo" width="19%">
+  <img src="imagens/osteria-lume/celular-escuro.jpg" alt="Cardápio no celular em tema escuro" width="19%">
 </p>
 
 </details>
@@ -105,7 +105,7 @@ Cardápio digital de um **restaurante italiano fictício**, feito para o cliente
 - Busca por nome ou ingrediente que ignora acentos, e filtros por selo
 - Almoço executivo que só aparece em dias úteis, no horário do almoço (fuso de São Paulo)
 - Português e inglês, com o idioma escolhido automaticamente pelo navegador
-- Tema claro e escuro, indicador de "Aberto agora" e horário de funcionamento
+- Tema escuro, com botão para o claro, indicador de "Aberto agora" e horário de funcionamento
 - Páginas estáticas com imagens otimizadas, rápidas até em conexão móvel
 
 <img src="https://img.shields.io/badge/Next.js_16-000000?style=flat-square&logo=nextdotjs&logoColor=white" alt="Next.js"> <img src="https://img.shields.io/badge/React_19-20232A?style=flat-square&logo=react&logoColor=61DAFB" alt="React"> <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript"> <img src="https://img.shields.io/badge/Tailwind_4-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white" alt="Tailwind CSS">

@@ -8,13 +8,13 @@ h1, p { margin: 0; }
 button { font: inherit; color: inherit; touch-action: manipulation; }
 
 /* Cada ramo pinta a página: fundo, letra e botão. */
-:root { --fundo: #ffc93c; --letra: #2a1733; --botao: #2a1733; --no-botao: #fff; }
+:root { --fundo: #ff7fa3; --letra: #22060f; --botao: #22060f; --no-botao: #fff; }
 .abertura { position: relative; display: grid; grid-template-columns: minmax(0, 1fr); min-height: 100svh; overflow: clip; color: var(--letra); background: var(--fundo); transition: background-color .4s ease-out, color .25s ease-out; }
-:root[data-ramo="salao"] { --fundo: #12594c; --letra: #fff1e8; --botao: #f7bd72; --no-botao: #0a2925; }
+:root[data-ramo="salao"] { --fundo: #6fd0ac; --letra: #06150f; --botao: #06150f; --no-botao: #fff; }
 :root[data-ramo="barbearia"] { --fundo: #c9a55c; --letra: #17120a; --botao: #17120a; --no-botao: #fff; }
 :root[data-ramo="academia"] { --fundo: #c2202f; --letra: #fff; --botao: #fff; --no-botao: #7a0f1a; }
-:root[data-ramo="restaurante"] { --fundo: #a63f1c; --letra: #fff; --botao: #fff; --no-botao: #4a1a0a; }
-:root[data-ramo="loja"] { --fundo: #ffb094; --letra: #141414; --botao: #141414; --no-botao: #fff; }
+:root[data-ramo="restaurante"] { --fundo: #f0803c; --letra: #1d0c03; --botao: #1d0c03; --no-botao: #fff; }
+:root[data-ramo="loja"] { --fundo: #ecd9c3; --letra: #1b140c; --botao: #1b140c; --no-botao: #fff; }
 a { color: inherit; text-underline-offset: 5px; }
 :focus-visible { outline: 3px solid var(--letra); outline-offset: 4px; }
 
