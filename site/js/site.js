@@ -4,6 +4,8 @@ const WHATSAPP = "";
 const EXEMPLOS = [
   { id: "confeitaria", ramo: "Confeitaria", nome: "Forminha", frase: "O cliente monta a caixa de docinhos e vê o preço na hora.", link: "https://forminha-six.vercel.app" },
   { id: "salao", ramo: "Salão", nome: "Madeixa", frase: "A cliente escolhe os serviços e vê o tempo, o preço e os dias livres.", link: "https://madeixa-nine.vercel.app" },
+  { id: "barbearia", ramo: "Barbearia", nome: "Black Crown", frase: "O cliente escolhe o pente, vê o corte e o preço e pede o horário.", link: "https://barbearia-black-crown.vercel.app" },
+  { id: "academia", ramo: "Academia", nome: "FORJA", frase: "O aluno monta o plano na barra e vê a mensalidade na hora.", link: "https://forja-academia.vercel.app" },
   { id: "restaurante", ramo: "Restaurante", nome: "Osteria Lume", frase: "O cliente abre o cardápio pelo QR Code da mesa e busca o prato.", link: "https://osteria-lume.vercel.app/pt" },
   { id: "loja", ramo: "Loja", nome: "Varal", frase: "O cliente escolhe as peças, e o pedido sai pronto para o WhatsApp.", link: "https://varal-nine.vercel.app" },
 ];
@@ -13,14 +15,14 @@ const EXEMPLOS = [
   let atual = 0;
   $("#ramos").innerHTML = EXEMPLOS.map((e, i) => `<button type="button" data-i="${i}">${e.ramo}</button>`).join("");
   fones.innerHTML = EXEMPLOS.map((e, i) => `<button type="button" class="fone" data-i="${i}"><img src="img/${e.id}.webp" width="780" height="1600" alt="" draggable="false"></button>`).join("");
-  const lugar = (i, a) => ((i - a + 1 + n) % n) - 1; // -1 à esquerda, 0 no centro, 1 e 2 à direita
+  const lugar = (i, a) => ((i - a + 1 + n) % n) - 1; // -1 à esquerda, 0 no centro, 1 em diante à direita
 
   function mostrar(novo) {
     const passo = lugar(novo, atual);
     [...fones.children].forEach((f, i) => {
       const antes = lugar(i, atual), depois = lugar(i, novo), volta = passo && depois !== antes - passo;
       if (volta) { f.style.transition = "none"; f.style.setProperty("--lugar", depois); f.offsetWidth; f.style.transition = ""; if (!calmo.matches) f.animate([{ opacity: 0 }, {}], { duration: 260, easing: "ease-out" }); }
-      f.style.setProperty("--lugar", depois); f.dataset.lugar = depois;
+      f.style.setProperty("--lugar", depois); f.dataset.lugar = Math.min(depois, 3);
       f.setAttribute("aria-label", depois ? `Mostrar ${EXEMPLOS[i].nome}` : `Abrir o exemplo ${EXEMPLOS[i].nome}`);
       f.tabIndex = depois ? -1 : 0;
     });

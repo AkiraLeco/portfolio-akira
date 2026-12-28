@@ -25,8 +25,8 @@
 | 🃏 [**Vino Cards**](#vino-cards) | Lojas e cardápios | 🚧 Em desenvolvimento | Next.js 16 · React 19 · TypeScript | [Ver online](https://vino-cards.vercel.app) · [Código](https://github.com/AkiraLeco/vino-cards) |
 | 🛍️ [**NORTE**](#norte-ecommerce) | Lojas e cardápios | ✅ Concluído | React · Vite · React Router | [Código](https://github.com/AkiraLeco/norte-ecommerce) |
 | 🍽️ [**Sabor & Arte**](#sabor-e-arte) | Lojas e cardápios | ✅ Concluído | React · Vite · React Router | [Código](https://github.com/AkiraLeco/sabor-e-arte) |
-| 🏋️ [**FORJA Academia**](#academia) | Sites e landing pages | ✅ Concluído | React · Vite · React Router | [Código](https://github.com/AkiraLeco/forja-academia) |
-| 💈 [**Black Crown Barbershop**](#barbearia) | Sites e landing pages | ✅ Concluído | Node.js · Express · HTML | [Código](https://github.com/AkiraLeco/barbearia-black-crown) |
+| 🏋️ [**FORJA**](#academia) | Sites | 🟢 Demonstração no ar | HTML · CSS · JavaScript | [Ver online](https://forja-academia.vercel.app) · [Código](https://github.com/AkiraLeco/forja-academia) |
+| 💈 [**Black Crown**](#barbearia) | Sites | 🟢 Demonstração no ar | HTML · CSS · JavaScript | [Ver online](https://barbearia-black-crown.vercel.app) · [Código](https://github.com/AkiraLeco/barbearia-black-crown) |
 | 💎 [**Maison Áurea**](#loja-premium) | Lojas e cardápios | ✅ Concluído | Node.js · Express · HTML | [Código](https://github.com/AkiraLeco/maison-aurea) |
 
 ### 🍬 Forminha
@@ -263,63 +263,41 @@ Site institucional, cardápio interativo, carrinho, checkout e painel administra
 
 <a href="https://github.com/AkiraLeco/sabor-e-arte"><img src="https://img.shields.io/badge/C%C3%B3digo-181717?style=for-the-badge&logo=github&logoColor=white" alt="Código no GitHub"></a>
 
-### 🏋️ FORJA Academia
+### 🏋️ FORJA
 <a id="academia"></a>
 
-<img src="https://img.shields.io/badge/Projeto%20fict%C3%ADcio-f59e0b?style=flat-square" alt="Projeto fictício"> <img src="https://img.shields.io/badge/Sites%20e%20landing%20pages-1e293b?style=flat-square" alt="Sites e landing pages"> <img src="https://img.shields.io/badge/Conclu%C3%ADdo-22c55e?style=flat-square" alt="✅ Concluído">
-
-Site institucional e landing page para uma academia fictícia: estrutura, modalidades, planos, equipe, depoimentos, galeria e formulário de contato com validação no navegador e no servidor.
-
-> Preços, depoimentos, equipe, estatísticas e contatos são fictícios e sinalizados no site. Fotos do Unsplash.
+Site de uma **academia fictícia**, sem servidor nem banco de dados.
 
 <p align="center">
-  <img src="imagens/academia/desktop.webp" alt="FORJA Academia no computador" width="74%">
-  <img src="imagens/academia/mobile.webp" alt="FORJA Academia no celular" width="22%">
+  <img src="imagens/academia/desktop.webp" alt="FORJA no computador" width="74%">
+  <img src="imagens/academia/mobile.webp" alt="FORJA no celular" width="22%">
 </p>
 
 **Destaques**
-- Contadores animados, cards com hover e carrossel de depoimentos
-- Galeria com lightbox e navegação por teclado
-- Formulário com máscara, validação e estados de carregamento, sucesso e erro
-- Botão flutuante de WhatsApp
+- O aluno monta o plano colocando anilhas na barra e vê a mensalidade na hora
+- Grade de aulas por dia, com aula grátis em um toque
+- A mensagem sai pronta para o WhatsApp
+- Modalidades, preços e horários ficam em um arquivo só
 
-**Detalhes técnicos**
-- API de contato com validação, rate limit e sanitização, protegida com Helmet (CSP)
-- SEO básico com JSON-LD, skip link, foco visível, ARIA e prefers-reduced-motion
-- Conteúdo editável em um único arquivo de dados
+[Ver online](https://forja-academia.vercel.app) · [Código](https://github.com/AkiraLeco/forja-academia)
 
-<img src="https://img.shields.io/badge/React-334155?style=flat-square" alt="React"> <img src="https://img.shields.io/badge/Vite-334155?style=flat-square" alt="Vite"> <img src="https://img.shields.io/badge/React%20Router-334155?style=flat-square" alt="React Router"> <img src="https://img.shields.io/badge/Framer%20Motion-334155?style=flat-square" alt="Framer Motion"> <img src="https://img.shields.io/badge/Node.js-334155?style=flat-square" alt="Node.js"> <img src="https://img.shields.io/badge/Express-334155?style=flat-square" alt="Express"> <img src="https://img.shields.io/badge/CSS%20puro-334155?style=flat-square" alt="CSS puro">
-
-<a href="https://github.com/AkiraLeco/forja-academia"><img src="https://img.shields.io/badge/C%C3%B3digo-181717?style=for-the-badge&logo=github&logoColor=white" alt="Código no GitHub"></a>
-
-### 💈 Black Crown Barbershop
+### 💈 Black Crown
 <a id="barbearia"></a>
 
-<img src="https://img.shields.io/badge/Projeto%20fict%C3%ADcio-f59e0b?style=flat-square" alt="Projeto fictício"> <img src="https://img.shields.io/badge/Sites%20e%20landing%20pages-1e293b?style=flat-square" alt="Sites e landing pages"> <img src="https://img.shields.io/badge/Conclu%C3%ADdo-22c55e?style=flat-square" alt="✅ Concluído">
-
-Site premium em preto e dourado para uma barbearia fictícia. Reúne serviços e preços, clube de planos mensais, equipe, galeria, depoimentos e um agendamento online que grava os pedidos e impede horário duplicado para o mesmo barbeiro.
-
-> Nomes, preços e contatos são fictícios. Imagens do Unsplash.
+Site de uma **barbearia fictícia**, sem servidor nem banco de dados.
 
 <p align="center">
-  <img src="imagens/barbearia/desktop.webp" alt="Black Crown Barbershop no computador" width="74%">
-  <img src="imagens/barbearia/mobile.webp" alt="Black Crown Barbershop no celular" width="22%">
+  <img src="imagens/barbearia/desktop.webp" alt="Black Crown no computador" width="74%">
+  <img src="imagens/barbearia/mobile.webp" alt="Black Crown no celular" width="22%">
 </p>
 
 **Destaques**
-- Contadores animados, carrossel de depoimentos e galeria com lightbox
-- Planos mensais (Clube) e equipe
-- Agendamento com bloqueio de horário duplicado
-- Menu hambúrguer no celular e suporte a prefers-reduced-motion
+- O cliente escolhe o corte pelo número do pente e vê o desenho mudar
+- Preço e tempo aparecem na hora
+- Só mostra horários em que o serviço cabe antes de fechar
+- O pedido de horário sai pronto para o WhatsApp
 
-**Detalhes técnicos**
-- Validação no navegador e no servidor
-- API de agendamentos com respostas 201, 400 e 409 (horário ocupado)
-- Front-end em HTML, CSS e JavaScript puros, sem frameworks
-
-<img src="https://img.shields.io/badge/Node.js-334155?style=flat-square" alt="Node.js"> <img src="https://img.shields.io/badge/Express-334155?style=flat-square" alt="Express"> <img src="https://img.shields.io/badge/HTML-334155?style=flat-square" alt="HTML"> <img src="https://img.shields.io/badge/CSS-334155?style=flat-square" alt="CSS"> <img src="https://img.shields.io/badge/JavaScript-334155?style=flat-square" alt="JavaScript">
-
-<a href="https://github.com/AkiraLeco/barbearia-black-crown"><img src="https://img.shields.io/badge/C%C3%B3digo-181717?style=for-the-badge&logo=github&logoColor=white" alt="Código no GitHub"></a>
+[Ver online](https://barbearia-black-crown.vercel.app) · [Código](https://github.com/AkiraLeco/barbearia-black-crown)
 
 ### 💎 Maison Áurea
 <a id="loja-premium"></a>

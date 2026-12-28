@@ -77,8 +77,8 @@ Trabalho principalmente com **Next.js, React e TypeScript**. Nos meus projetos p
 <td width="33%" align="center" valign="top"><a href="PROJETOS.md#sabor-e-arte"><img src="imagens/sabor-e-arte/desktop.webp" alt="Sabor & Arte" width="100%"></a><br><b>🍽️ Sabor & Arte</b><br><sub>Restaurante com cardápio digital e pedidos online</sub></td>
   </tr>
   <tr>
-<td width="33%" align="center" valign="top"><a href="PROJETOS.md#academia"><img src="imagens/academia/desktop.webp" alt="FORJA Academia" width="100%"></a><br><b>🏋️ FORJA Academia</b><br><sub>Site institucional para academia</sub></td>
-<td width="33%" align="center" valign="top"><a href="PROJETOS.md#barbearia"><img src="imagens/barbearia/desktop.webp" alt="Black Crown Barbershop" width="100%"></a><br><b>💈 Black Crown Barbershop</b><br><sub>Barbearia premium com agendamento online</sub></td>
+<td width="33%" align="center" valign="top"><a href="PROJETOS.md#academia"><img src="imagens/academia/desktop.webp" alt="FORJA" width="100%"></a><br><b>🏋️ FORJA</b><br><sub>Academia, com o plano montado na tela</sub></td>
+<td width="33%" align="center" valign="top"><a href="PROJETOS.md#barbearia"><img src="imagens/barbearia/desktop.webp" alt="Black Crown" width="100%"></a><br><b>💈 Black Crown</b><br><sub>Barbearia, com o corte escolhido pelo pente</sub></td>
 <td width="33%" align="center" valign="top"><a href="PROJETOS.md#loja-premium"><img src="imagens/loja-premium/desktop.webp" alt="Maison Áurea" width="100%"></a><br><b>💎 Maison Áurea</b><br><sub>Loja virtual premium de joias</sub></td>
   </tr>
 </table>
@@ -93,8 +93,8 @@ Trabalho principalmente com **Next.js, React e TypeScript**. Nos meus projetos p
 | 🍝 **Osteria Lume** | Cardápio digital de restaurante italiano | 🟢 Demonstração no ar | [Ver online](https://osteria-lume.vercel.app) · [Código](https://github.com/AkiraLeco/osteria-lume) |
 | 🛍️ **NORTE** | E-commerce de moda com painel administrativo | ✅ Concluído | [Código](https://github.com/AkiraLeco/norte-ecommerce) |
 | 🍽️ **Sabor & Arte** | Restaurante com cardápio digital e pedidos online | ✅ Concluído | [Código](https://github.com/AkiraLeco/sabor-e-arte) |
-| 🏋️ **FORJA Academia** | Site institucional para academia | ✅ Concluído | [Código](https://github.com/AkiraLeco/forja-academia) |
-| 💈 **Black Crown Barbershop** | Barbearia premium com agendamento online | ✅ Concluído | [Código](https://github.com/AkiraLeco/barbearia-black-crown) |
+| 🏋️ **FORJA** | Academia, com o plano montado na tela | 🟢 Demonstração no ar | [Ver online](https://forja-academia.vercel.app) · [Código](https://github.com/AkiraLeco/forja-academia) |
+| 💈 **Black Crown** | Barbearia, com o corte escolhido pelo pente | 🟢 Demonstração no ar | [Ver online](https://barbearia-black-crown.vercel.app) · [Código](https://github.com/AkiraLeco/barbearia-black-crown) |
 | 💎 **Maison Áurea** | Loja virtual premium de joias | ✅ Concluído | [Código](https://github.com/AkiraLeco/maison-aurea) |
 
 <div align="center">
