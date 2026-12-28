@@ -26,7 +26,7 @@
 | 🛍️ [**NORTE**](#norte-ecommerce) | Lojas e cardápios | ✅ Concluído | React · Vite · React Router | [Código](https://github.com/AkiraLeco/norte-ecommerce) |
 | 🍽️ [**Sabor & Arte**](#sabor-e-arte) | Lojas e cardápios | ✅ Concluído | React · Vite · React Router | [Código](https://github.com/AkiraLeco/sabor-e-arte) |
 | 🏋️ [**FORJA Academia**](#academia) | Sites e landing pages | 🟢 Demonstração no ar | React · Vite · React Router | [Ver online](https://forja-academia-beta.vercel.app) · [Código](https://github.com/AkiraLeco/forja-academia) |
-| 💈 [**Black Crown Barbershop**](#barbearia) | Sites e landing pages | ✅ Concluído | Node.js · Express · HTML | [Código](https://github.com/AkiraLeco/barbearia-black-crown) |
+| 💈 [**Black Crown Barbershop**](#barbearia) | Sites e landing pages | 🟢 Demonstração no ar | HTML · CSS · JavaScript | [Ver online](https://barbearia-black-crown.vercel.app) · [Código](https://github.com/AkiraLeco/barbearia-black-crown) |
 | 💎 [**Maison Áurea**](#loja-premium) | Lojas e cardápios | ✅ Concluído | Node.js · Express · HTML | [Código](https://github.com/AkiraLeco/maison-aurea) |
 
 ### 🍬 Forminha
@@ -299,7 +299,7 @@ Site institucional e landing page para uma academia fictícia: estrutura, modali
 
 Site premium em preto e dourado para uma barbearia fictícia. Reúne serviços e preços, clube de planos mensais, equipe, galeria, depoimentos e um agendamento online que grava os pedidos e impede horário duplicado para o mesmo barbeiro.
 
-> Nomes, preços e contatos são fictícios. Imagens do Unsplash.
+> Nomes, preços e contatos são fictícios. Fotos feitas com IA. No ar, o agendamento é só demonstração e não envia nada.
 
 <p align="center">
   <img src="imagens/barbearia/desktop.webp" alt="Black Crown Barbershop no computador" width="74%">

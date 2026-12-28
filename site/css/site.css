@@ -11,6 +11,7 @@ button { font: inherit; color: inherit; touch-action: manipulation; }
 :root { --fundo: #ffc93c; --letra: #2a1733; --botao: #2a1733; --no-botao: #fff; }
 .abertura { position: relative; display: grid; grid-template-columns: minmax(0, 1fr); min-height: 100svh; overflow: clip; color: var(--letra); background: var(--fundo); transition: background-color .4s ease-out, color .25s ease-out; }
 :root[data-ramo="salao"] { --fundo: #12594c; --letra: #fff1e8; --botao: #f7bd72; --no-botao: #0a2925; }
+:root[data-ramo="barbearia"] { --fundo: #c9a55c; --letra: #17120a; --botao: #17120a; --no-botao: #fff; }
 :root[data-ramo="academia"] { --fundo: #c2202f; --letra: #fff; --botao: #fff; --no-botao: #7a0f1a; }
 :root[data-ramo="restaurante"] { --fundo: #a63f1c; --letra: #fff; --botao: #fff; --no-botao: #4a1a0a; }
 :root[data-ramo="loja"] { --fundo: #ffb094; --letra: #141414; --botao: #141414; --no-botao: #fff; }
@@ -105,7 +106,7 @@ details p { max-width: 58ch; padding-bottom: 1.2rem; }
   .botao { width: fit-content; }
   .nota { grid-column: 1; grid-row: 5; padding: 1rem 0 0 var(--lado); }
 }
-@media (max-width: 859px) and (min-width: 600px) { .texto, .topo, .acao, .nota { padding-inline: 8vw; } .ramos { grid-template-columns: repeat(5, auto); justify-content: space-between; gap: 0; } .legenda { min-height: 5rem; } }
+@media (max-width: 859px) and (min-width: 600px) { .texto, .topo, .acao, .nota { padding-inline: 8vw; } .ramos { grid-template-columns: repeat(6, auto); justify-content: space-between; gap: 0; } .legenda { min-height: 5rem; } }
 @media (min-width: 860px) {
   .bloco { padding-block: 5.5rem; }
   .sobre, .duvidas { padding-top: 0; }
@@ -136,7 +137,6 @@ details p { max-width: 58ch; padding-bottom: 1.2rem; }
   .fone { left: 0; margin-left: 6px; transform-origin: 0 50%; }
   .fone[data-lugar="-1"] { opacity: 0; pointer-events: none; transform: translateX(-30%) scale(.88); }
 }
-@media (min-width: 1200px) { .ramos { grid-template-columns: repeat(5, auto); } }
 @media (min-width: 1800px) { html { font-size: 118.75%; } }
 @media (min-width: 2400px) { html { font-size: 143.75%; } }
 @media (prefers-reduced-motion: reduce) { *, *::before, *::after { transition: none !important; } }

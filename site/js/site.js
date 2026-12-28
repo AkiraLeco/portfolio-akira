@@ -4,6 +4,7 @@ const WHATSAPP = "";
 const EXEMPLOS = [
   { id: "confeitaria", ramo: "Confeitaria", nome: "Forminha", frase: "O cliente monta a caixa de docinhos e vê o preço na hora.", link: "https://forminha-six.vercel.app" },
   { id: "salao", ramo: "Salão", nome: "Madeixa", frase: "A cliente escolhe os serviços e vê o tempo, o preço e os dias livres.", link: "https://madeixa-nine.vercel.app" },
+  { id: "barbearia", ramo: "Barbearia", nome: "Black Crown", frase: "O cliente vê os serviços, os planos e a equipe e pede um horário.", link: "https://barbearia-black-crown.vercel.app" },
   { id: "academia", ramo: "Academia", nome: "FORJA", frase: "O aluno vê a estrutura, as modalidades e os planos e chama no WhatsApp.", link: "https://forja-academia-beta.vercel.app" },
   { id: "restaurante", ramo: "Restaurante", nome: "Osteria Lume", frase: "O cliente abre o cardápio pelo QR Code da mesa e busca o prato.", link: "https://osteria-lume.vercel.app/pt" },
   { id: "loja", ramo: "Loja", nome: "Varal", frase: "O cliente escolhe as peças, e o pedido sai pronto para o WhatsApp.", link: "https://varal-nine.vercel.app" },
