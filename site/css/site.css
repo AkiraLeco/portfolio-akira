@@ -166,3 +166,16 @@ details p { max-width: 36rem; padding-bottom: 1.4rem; color: var(--suave); }
 .acoes { grid-template-columns: minmax(0, 1fr); }
 h1 { --base: clamp(3rem, 5.8vw, 5.6rem); }
 @media (max-width: 859px) { h1 { --base: clamp(2rem, 11vw, 4.6rem); } }
+
+/* Foto na primeira tela com o texto por cima e menu sem faixa. */
+.topo { margin-bottom: -4.25rem; background: transparent; border-bottom-color: transparent; text-shadow: 0 1px 10px rgb(0 0 0 / .6); }
+.topo .botao { text-shadow: none; }
+.topo[data-rolou], .menu-aberto .topo, .topo.menu-aberto { background: var(--fundo); border-bottom-color: rgb(255 255 255 / .14); }
+.abertura { min-height: 100svh; padding-top: 5.5rem; }
+@media (max-width: 859px) {
+  .abertura { min-height: 0; padding-top: max(9rem, calc(100svh - 28rem)); }
+  .fotos { height: 100svh; }
+  .fotos::after { background: linear-gradient(0deg, var(--fundo) 2%, color-mix(in srgb, var(--fundo) 82%, transparent) 42%, transparent 70%); }
+  .texto { text-shadow: 0 1px 12px rgb(0 0 0 / .5); }
+  .texto .botao, .ramos button { text-shadow: none; }
+}

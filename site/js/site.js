@@ -41,3 +41,11 @@ const EXEMPLOS = [
     $("#contatoTexto").textContent = "Me conte qual é o seu negócio e o que você precisa.";
   }
 }
+
+// Sobre a foto, o menu não tem fundo. Ao rolar, ganha fundo para continuar legível.
+(() => {
+  const topo = document.querySelector(".topo");
+  const ver = () => topo.toggleAttribute("data-rolou", window.scrollY > 40);
+  ver();
+  window.addEventListener("scroll", ver, { passive: true });
+})();
