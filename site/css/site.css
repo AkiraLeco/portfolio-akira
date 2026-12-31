@@ -179,3 +179,11 @@ h1 { --base: clamp(3rem, 5.8vw, 5.6rem); }
   .texto { text-shadow: 0 1px 12px rgb(0 0 0 / .5); }
   .texto .botao, .ramos button { text-shadow: none; }
 }
+
+/* Efeito nos botões ao passar o mouse (só onde há mouse). */
+@media (hover: hover) {
+  .botao:hover { filter: brightness(1.1); transform: translateY(-2px); }
+  .botao.vazio:hover { border-color: var(--claro); }
+  .ramos button:hover { border-color: var(--cor); }
+  .botao:active { transform: scale(.98); }
+}
