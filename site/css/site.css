@@ -154,3 +154,15 @@ details p { max-width: 36rem; padding-bottom: 1.4rem; color: var(--suave); }
 @media (min-width: 2000px) { html { font-size: 125%; } }
 @media (prefers-reduced-motion: no-preference) { html { scroll-behavior: smooth; } }
 @media (prefers-reduced-motion: reduce) { *, *::before, *::after { transition: none !important; } }
+
+/* Proposta dos 10 pontos: cor de verdade por ramo, um botão, sem caixas iguais. */
+:root { --fundo: #8f1240; --cor: #ffd35c; --no-cor: #3a0a1c; }
+[data-ramo="salao"] { --fundo: #0f5444; --cor: #ffd9a0; --no-cor: #1d1204; }
+[data-ramo="restaurante"] { --fundo: #46521f; --cor: #ffcf6b; --no-cor: #241800; }
+[data-ramo="loja"] { --fundo: #8c3b20; --cor: #ffe2b8; --no-cor: #2a1005; }
+[data-ramo="barbearia"] { --fundo: #0b0908; --cor: #d3ae62; --no-cor: #17120a; }
+[data-ramo="academia"] { --fundo: #0a0a0b; --cor: #f2505c; --no-cor: #1c0205; }
+.quem strong { color: var(--cor); }
+.acoes { grid-template-columns: minmax(0, 1fr); }
+h1 { --base: clamp(3rem, 5.8vw, 5.6rem); }
+@media (max-width: 859px) { h1 { --base: clamp(2rem, 11vw, 4.6rem); } }
